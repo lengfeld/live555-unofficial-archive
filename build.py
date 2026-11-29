@@ -37,6 +37,8 @@ def is_line_with_version(line):
         return True
     elif line == "2003:03;11:":  # special case
         return True
+    elif line == "2026-11.29:":  # special case - typo
+        return True
     return False
 
 
