@@ -6,6 +6,41 @@
 </head>
 <body>
 <h1>live555 unofficial archive - list</h1>
+<h2 id='2026.11.29'>2026.11.29</h2>
+<ul>
+<li>size: 679 K</li>
+<li>tarball: <a href='https://github.com/lengfeld/live555-unofficial-archive/raw/main/srcs/localgetter/live.2026.11.29.tar.gz'>live.2026.11.29.tar.gz</a></li>
+<li>git tag link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/tree/v2026.11.29'>v2026.11.29</a></li>
+<li>git diff link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/compare/v2026.11.27..v2026.11.29'>v2026.11.27..v2026.11.29</a></li>
+</ul>
+<h3>Changelog</h3>
+<pre>- When handling a HTTP "POST" command (to set up RTSP-over-HTTP tunneling), make sure that
+  we disable any RTP/RTCP-over-TCP streaming that we might have already set up on
+  the input socket.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)</pre>
+<h3>Checksums</h3>
+<ul>
+<li>md5: a8605fb7f577658fdc6e6125d2251e8a</li>
+<li>sha256: 0f9472708e3279d0ae618186859fba5bca3167d38e360771bc7af0067ef41a3c</li>
+<li>sha512: dc42bc3aecee677f5ec9a84995fcacb69c82b5fdb9abcdb1df6bb2402de5a2ece437fb6135e7ed31a669a942dba77d5456c9b62ab6127ba17fd473ab65415ee6</li>
+</ul>
+<h2 id='2026.11.27'>2026.11.27</h2>
+<ul>
+<li>size: 679 K</li>
+<li>tarball: <a href='https://github.com/lengfeld/live555-unofficial-archive/raw/main/srcs/localgetter/live.2026.11.27.tar.gz'>live.2026.11.27.tar.gz</a></li>
+<li>git tag link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/tree/v2026.11.27'>v2026.11.27</a></li>
+<li>git diff link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/compare/v2026.11.22..v2026.11.27'>v2026.11.22..v2026.11.27</a></li>
+</ul>
+<h3>Changelog</h3>
+<pre>- Updated the "RTSPServer" code to reject HTTP "GET" and "POST" requests (used to set up
+  RTSP-over-HTTP tunneling) if we have already set up a RTSP-over-HTTP tunnel.
+  Also, protect against sockets being created but not freed if we handle multiple "POST"
+  requests.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)</pre>
+<h3>Checksums</h3>
+<ul>
+<li>md5: e333c7fb30522482a76dfa245db9f090</li>
+<li>sha256: b10f5f5ae768c2fa9c175d7ad31b2e17dcbde9598ef368f012921f55ad69c336</li>
+<li>sha512: e347f3170560652d3ed155eaa35e671f4a9f0b68043f366cb87d7a8876175f001a1015a785d22dd8906f0d77257b97314452ff86c478cf75239ad2c11cd25864</li>
+</ul>
 <h2 id='2026.11.22'>2026.11.22</h2>
 <ul>
 <li>size: 679 K</li>
