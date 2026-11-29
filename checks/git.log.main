@@ -1,3 +1,36 @@
+commit daf7aaf18c205f607434b86fbaed6af8011c65ca
+tree 060f41e137fbca863080925ad5b551bd37eac5fb
+parent a62e8de17d0e9a4be7ff498ea7b4d36d2973c1d1
+author Live Networks, Inc <invalid@example.com> 1795910400 +0000
+committer live555-unofficial-archive <invalid@example.com> 1795910400 +0000
+
+    unpack live.2026.11.29.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - When handling a HTTP "POST" command (to set up RTSP-over-HTTP tunneling), make sure that
+      we disable any RTP/RTCP-over-TCP streaming that we might have already set up on
+      the input socket.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)
+
+commit a62e8de17d0e9a4be7ff498ea7b4d36d2973c1d1
+tree a9a35a0d05b6f64b2bbb34c87d0adf9229f2d9d2
+parent 17a4a39d9d2bdbbca965f5bef571ebb77a25cf63
+author Live Networks, Inc <invalid@example.com> 1795737600 +0000
+committer live555-unofficial-archive <invalid@example.com> 1795737600 +0000
+
+    unpack live.2026.11.27.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Updated the "RTSPServer" code to reject HTTP "GET" and "POST" requests (used to set up
+      RTSP-over-HTTP tunneling) if we have already set up a RTSP-over-HTTP tunnel.
+      Also, protect against sockets being created but not freed if we handle multiple "POST"
+      requests.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)
+
 commit 17a4a39d9d2bdbbca965f5bef571ebb77a25cf63
 tree 6e08084273764288889c86bdb153fecba88ee540
 parent 7f00358b4936f815c37ec7d569f011fc93413082

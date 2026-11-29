@@ -12058,3 +12058,72 @@ Date:   Sun Nov 22 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.11.27
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Nov 27 00:00:00 2026 +0000
+
+live555 2026.11.27
+
+commit a62e8de17d0e9a4be7ff498ea7b4d36d2973c1d1
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Nov 27 00:00:00 2026 +0000
+
+    unpack live.2026.11.27.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Updated the "RTSPServer" code to reject HTTP "GET" and "POST" requests (used to set up
+      RTSP-over-HTTP tunneling) if we have already set up a RTSP-over-HTTP tunnel.
+      Also, protect against sockets being created but not freed if we handle multiple "POST"
+      requests.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)
+----
+tag v2026.11.27-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Nov 27 00:00:00 2026 +0000
+
+live555 2026.11.27 from localgetter
+
+commit 07e6c6ed4b1f8a0e04c09e264e43c911e500fa8a
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Nov 27 00:00:00 2026 +0000
+
+    unpack live.2026.11.27.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----
+tag v2026.11.29
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Sun Nov 29 00:00:00 2026 +0000
+
+live555 2026.11.29
+
+commit daf7aaf18c205f607434b86fbaed6af8011c65ca
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Sun Nov 29 00:00:00 2026 +0000
+
+    unpack live.2026.11.29.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - When handling a HTTP "POST" command (to set up RTSP-over-HTTP tunneling), make sure that
+      we disable any RTP/RTCP-over-TCP streaming that we might have already set up on
+      the input socket.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)
+----
+tag v2026.11.29-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Sun Nov 29 00:00:00 2026 +0000
+
+live555 2026.11.29 from localgetter
+
+commit 6ebd027105c4092524d898582340bf5d5b871784
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Sun Nov 29 00:00:00 2026 +0000
+
+    unpack live.2026.11.29.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----

@@ -686,6 +686,7 @@ mediaServer/ntxfer.264
 mediaServer/slamtv10.264
 mediaServer/slamtv60.264
 mediaServer/tc10.264
+mediaServer/#version.hh#
 mediaServer/version.hh
 proxyServer/COPYING
 proxyServer/COPYING.LESSER
