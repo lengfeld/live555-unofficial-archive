@@ -1,6 +1,6 @@
 ref: refs/heads/main-readme	HEAD
 b6d93525dc9ddee168188a24c1d55ec2ab718055	HEAD
-daf7aaf18c205f607434b86fbaed6af8011c65ca	refs/heads/main
+b35c647e0ee28834d0e1acf0a4c3599dbaef5d88	refs/heads/main
 b6d93525dc9ddee168188a24c1d55ec2ab718055	refs/heads/main-readme
 1452e90957a465a5fe76f269764d4a6fc41729f7	refs/tags/v2002.10.11-tree
 75fca6a5979d6462792a8f6d1f88eec2419fe746	refs/tags/v2002.10.11-tree^{}
@@ -1658,3 +1658,7 @@ bdb10746857a5d59ea0a7a9ac6ce13edc5db8440	refs/tags/v2026.11.27-tree
 daf7aaf18c205f607434b86fbaed6af8011c65ca	refs/tags/v2026.11.29^{}
 aea8c0722d2be16c361d9134fe58a22a700e212c	refs/tags/v2026.11.29-tree
 6ebd027105c4092524d898582340bf5d5b871784	refs/tags/v2026.11.29-tree^{}
+a2c4ae335006f0bc7a47085d24032a3afae45873	refs/tags/v2026.12.01
+b35c647e0ee28834d0e1acf0a4c3599dbaef5d88	refs/tags/v2026.12.01^{}
+ae29cf043dc504e7d2dd998b4bc84e2c39ced168	refs/tags/v2026.12.01-tree
+7d7c563fb18b9172530ad1004c57a826f2c813c9	refs/tags/v2026.12.01-tree^{}

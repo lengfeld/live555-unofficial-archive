@@ -1,3 +1,18 @@
+commit b35c647e0ee28834d0e1acf0a4c3599dbaef5d88
+tree 88fa92b7c7b449fb3897c9371acf883a89ec8d56
+parent daf7aaf18c205f607434b86fbaed6af8011c65ca
+author Live Networks, Inc <invalid@example.com> 1796083200 +0000
+committer live555-unofficial-archive <invalid@example.com> 1796083200 +0000
+
+    unpack live.2026.12.01.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Fixed a bug that could cause "MatroskaFileParser" to get into an infinite loop when
+      trying to parse some malformed files.  (Thanks to Matt Jesc for reporting this.)
+
 commit daf7aaf18c205f607434b86fbaed6af8011c65ca
 tree 060f41e137fbca863080925ad5b551bd37eac5fb
 parent a62e8de17d0e9a4be7ff498ea7b4d36d2973c1d1

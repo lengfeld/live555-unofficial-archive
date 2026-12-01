@@ -12127,3 +12127,36 @@ Date:   Sun Nov 29 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.12.01
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Tue Dec 1 00:00:00 2026 +0000
+
+live555 2026.12.01
+
+commit b35c647e0ee28834d0e1acf0a4c3599dbaef5d88
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Tue Dec 1 00:00:00 2026 +0000
+
+    unpack live.2026.12.01.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Fixed a bug that could cause "MatroskaFileParser" to get into an infinite loop when
+      trying to parse some malformed files.  (Thanks to Matt Jesc for reporting this.)
+----
+tag v2026.12.01-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Tue Dec 1 00:00:00 2026 +0000
+
+live555 2026.12.01 from localgetter
+
+commit 7d7c563fb18b9172530ad1004c57a826f2c813c9
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Tue Dec 1 00:00:00 2026 +0000
+
+    unpack live.2026.12.01.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----

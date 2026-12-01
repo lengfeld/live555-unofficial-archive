@@ -1,4 +1,7 @@
-2026-11.29:
+2026.12.01:
+- Fixed a bug that could cause "MatroskaFileParser" to get into an infinite loop when
+  trying to parse some malformed files.  (Thanks to Matt Jesc for reporting this.)
+2026.11.29:
 - When handling a HTTP "POST" command (to set up RTSP-over-HTTP tunneling), make sure that
   we disable any RTP/RTCP-over-TCP streaming that we might have already set up on
   the input socket.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)
