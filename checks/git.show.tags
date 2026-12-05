@@ -12160,3 +12160,38 @@ Date:   Tue Dec 1 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.12.04
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Dec 4 00:00:00 2026 +0000
+
+live555 2026.12.04
+
+commit 98c03d97d615c68acf7fac82f3573a49cdcab827
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Dec 4 00:00:00 2026 +0000
+
+    unpack live.2026.12.04.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Fixed a bug that could cause a RTSP server crash when a client tried to request a
+      RTSP 'seek' or 'scale' operation on a MP3 stream from a Matroska file.
+      (Thanks to Alexander Liggesmeyer (CISPA Helmholtz Center for Information Security)
+      for reporting this.)
+----
+tag v2026.12.04-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Dec 4 00:00:00 2026 +0000
+
+live555 2026.12.04 from localgetter
+
+commit da98e4db33eb6f4c0047b090eaf0a7c1d956bccf
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Dec 4 00:00:00 2026 +0000
+
+    unpack live.2026.12.04.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----
