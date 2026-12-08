@@ -1,3 +1,19 @@
+commit 906bffe430c5f6339cb9e61dbc5300c2e7f3fea3
+tree b0836d4ba78081aa11409f565069ec2ac065878b
+parent 98c03d97d615c68acf7fac82f3573a49cdcab827
+author Live Networks, Inc <invalid@example.com> 1796688000 +0000
+committer live555-unofficial-archive <invalid@example.com> 1796688000 +0000
+
+    unpack live.2026.12.08.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Fixed bugs in "H264VideoRTPSource", "H265VideoRTPSource", and "AMRAudioRTPSource"
+      that could potentially cause malicious RTSP servers to crash RTSP clients.
+      (Thanks to Dickson Wu (SEAL & CertiK) for reporting this.)
+
 commit 98c03d97d615c68acf7fac82f3573a49cdcab827
 tree f04a772c977fc89f43c518f7e819e9d7aa9444f4
 parent b35c647e0ee28834d0e1acf0a4c3599dbaef5d88
