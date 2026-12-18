@@ -12229,3 +12229,38 @@ Date:   Tue Dec 8 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.12.18
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Dec 18 00:00:00 2026 +0000
+
+live555 2026.12.18
+
+commit aa3141fb91ac8c6b117d8541f29ff2899acad159
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Dec 18 00:00:00 2026 +0000
+
+    unpack live.2026.12.18.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Updated the RTSP client code to make the parsing of "server_port=" parameters
+      (in RTSP "SETUP" responses) more robust, to allow for the possibility of the specified
+      RTCP port being different from the RTP port +1.
+      (Thanks to Taotao Li for reporting this.)
+----
+tag v2026.12.18-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Dec 18 00:00:00 2026 +0000
+
+live555 2026.12.18 from localgetter
+
+commit 595caef5fbf12f8ffd97fa807c7585be96ba8882
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Dec 18 00:00:00 2026 +0000
+
+    unpack live.2026.12.18.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----

@@ -1,3 +1,8 @@
+2026.12.18:
+- Updated the RTSP client code to make the parsing of "server_port=" parameters
+  (in RTSP "SETUP" responses) more robust, to allow for the possibility of the specified
+  RTCP port being different from the RTP port +1.
+  (Thanks to Taotao Li for reporting this.)
 2026.12.08:
 - Fixed bugs in "H264VideoRTPSource", "H265VideoRTPSource", and "AMRAudioRTPSource"
   that could potentially cause malicious RTSP servers to crash RTSP clients.
