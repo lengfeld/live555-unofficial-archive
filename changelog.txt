@@ -1,3 +1,6 @@
+2026.12.19:
+- The previous release accidentally broke the compilation of "playSIP.cpp" (in "testProgs").
+  This fixes it.
 2026.12.18:
 - Updated the RTSP client code to make the parsing of "server_port=" parameters
   (in RTSP "SETUP" responses) more robust, to allow for the possibility of the specified
@@ -18,7 +21,7 @@
 2026.11.29:
 - When handling a HTTP "POST" command (to set up RTSP-over-HTTP tunneling), make sure that
   we disable any RTP/RTCP-over-TCP streaming that we might have already set up on
-  the input socket.  (Thanks to Ozgun Kultekin, Wakefiled (wakefield.co) for reporting this.)
+  the input socket.  (Thanks to Ozgun Kultekin, Wakefield (wakefield.co) for reporting this.)
 2026.11.27:
 - Updated the "RTSPServer" code to reject HTTP "GET" and "POST" requests (used to set up
   RTSP-over-HTTP tunneling) if we have already set up a RTSP-over-HTTP tunnel.

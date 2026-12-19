@@ -12264,3 +12264,36 @@ Date:   Fri Dec 18 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.12.19
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Sat Dec 19 00:00:00 2026 +0000
+
+live555 2026.12.19
+
+commit a9ce68e07756e19316a8be35a1e954c289aaca57
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Sat Dec 19 00:00:00 2026 +0000
+
+    unpack live.2026.12.19.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - The previous release accidentally broke the compilation of "playSIP.cpp" (in "testProgs").
+      This fixes it.
+----
+tag v2026.12.19-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Sat Dec 19 00:00:00 2026 +0000
+
+live555 2026.12.19 from localgetter
+
+commit 300d7c64a3b59d0826b0b42a770099fbe0dbf991
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Sat Dec 19 00:00:00 2026 +0000
+
+    unpack live.2026.12.19.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----
