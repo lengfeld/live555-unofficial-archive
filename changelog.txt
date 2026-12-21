@@ -1,3 +1,6 @@
+2026.12.21:
+- In the "RTSPClient" implementation, updated "parseTransportParams" to make it more robust.
+  (Thanks to Taotao Li for this suggestion.)
 2026.12.19:
 - The previous release accidentally broke the compilation of "playSIP.cpp" (in "testProgs").
   This fixes it.

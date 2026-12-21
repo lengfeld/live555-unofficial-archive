@@ -1,3 +1,18 @@
+commit 59abe5cd9c8c7e20cc6e4833844963cc879fddf1
+tree 2cacd15b27cc54c4ac695d33eb1bce2efdf3bbf8
+parent a9ce68e07756e19316a8be35a1e954c289aaca57
+author Live Networks, Inc <invalid@example.com> 1797811200 +0000
+committer live555-unofficial-archive <invalid@example.com> 1797811200 +0000
+
+    unpack live.2026.12.21.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - In the "RTSPClient" implementation, updated "parseTransportParams" to make it more robust.
+      (Thanks to Taotao Li for this suggestion.)
+
 commit a9ce68e07756e19316a8be35a1e954c289aaca57
 tree edc7ad64ddc92a694df6cff76f602abaf780c1dc
 parent aa3141fb91ac8c6b117d8541f29ff2899acad159
