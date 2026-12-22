@@ -1,3 +1,6 @@
+2026.12.22:
+- In "RTSPServer"s "parseAuthorizationHeader()" function, fixed a minor memory leak that
+  could be caused by duplicated names in the header.  (Thanks to Tao Han for reporting this.)
 2026.12.21:
 - In the "RTSPClient" implementation, updated "parseTransportParams" to make it more robust.
   (Thanks to Taotao Li for this suggestion.)

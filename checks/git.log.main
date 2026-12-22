@@ -1,3 +1,18 @@
+commit 7c79b03ef8ded155d2d4ee910654dbf8d2cabb57
+tree 5e73e0e419bc7c7c4e1e144d4b433f52e7ffc904
+parent 59abe5cd9c8c7e20cc6e4833844963cc879fddf1
+author Live Networks, Inc <invalid@example.com> 1797897600 +0000
+committer live555-unofficial-archive <invalid@example.com> 1797897600 +0000
+
+    unpack live.2026.12.22.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - In "RTSPServer"s "parseAuthorizationHeader()" function, fixed a minor memory leak that
+      could be caused by duplicated names in the header.  (Thanks to Tao Han for reporting this.)
+
 commit 59abe5cd9c8c7e20cc6e4833844963cc879fddf1
 tree 2cacd15b27cc54c4ac695d33eb1bce2efdf3bbf8
 parent a9ce68e07756e19316a8be35a1e954c289aaca57
