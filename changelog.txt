@@ -1,3 +1,8 @@
+2026.12.23:
+- When parsing the SDP for a RTP audio session, check for an invalid channel count of 0.
+- Fixed a potential memory leak that could be caused by handling some RTCP "BYE" packets.
+- Fixed a potential memory leak in "RTSPServer" that could be caused by malformed Transport: headers.
+  (Thanks to Vivek Vardhan for reporting these issues.)
 2026.12.22:
 - In "RTSPServer"s "parseAuthorizationHeader()" function, fixed a minor memory leak that
   could be caused by duplicated names in the header.  (Thanks to Tao Han for reporting this.)

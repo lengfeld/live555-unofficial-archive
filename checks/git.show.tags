@@ -12363,3 +12363,38 @@ Date:   Tue Dec 22 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.12.23
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Wed Dec 23 00:00:00 2026 +0000
+
+live555 2026.12.23
+
+commit 3463141d567746b6b55c4ac4180efd1d0086e5b4
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Wed Dec 23 00:00:00 2026 +0000
+
+    unpack live.2026.12.23.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - When parsing the SDP for a RTP audio session, check for an invalid channel count of 0.
+    - Fixed a potential memory leak that could be caused by handling some RTCP "BYE" packets.
+    - Fixed a potential memory leak in "RTSPServer" that could be caused by malformed Transport: headers.
+      (Thanks to Vivek Vardhan for reporting these issues.)
+----
+tag v2026.12.23-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Wed Dec 23 00:00:00 2026 +0000
+
+live555 2026.12.23 from localgetter
+
+commit d7e8a6438e8f6580ac2a9b34973c140916a69c02
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Wed Dec 23 00:00:00 2026 +0000
+
+    unpack live.2026.12.23.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----
