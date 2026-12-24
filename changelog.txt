@@ -1,3 +1,11 @@
+2026.12.24:
+- Updated the fix that we'd made in version 2026.10.22 to properly handle RTP/RTCP-over-TCP
+  streaming if the "PLAY" command uses a different connection than the "SETUP" command.
+  (We also need to use the "PLAY" command's 'TLS state'; not just its socket number.)
+- If we handle a custom RTSP "REGISTER" command, and do password checking on this, then we
+  also need to do password checking when we handle "DEREGISTER".
+- Fixed a problem with the handling of the "reuse_connection" parameter in "REGISTER" commands.
+  (Thanks to Vivek Vardhan for reporting these issues.)
 2026.12.23:
 - When parsing the SDP for a RTP audio session, check for an invalid channel count of 0.
 - Fixed a potential memory leak that could be caused by handling some RTCP "BYE" packets.
@@ -75,7 +83,7 @@
 2026.10.22:
 - Fixed a bug that had accidentally been introduced in version 2026.07.23: We now correctly
   parse the "RTP/SAVP" and "RTP/SAVP/TCP" profile strings.
-- When a RTSP server is asked to stream RTP/RTSP-over-TCP, we don't record the TCP socket
+- When a RTSP server is asked to stream RTP/RTCP-over-TCP, we don't record the TCP socket
   number to use when we're processing the "SETUP" command.  Instead, we have to wait until
   we're processing the "PLAY" command, because the "PLAY" command might be using a different
   TCP connection (and thus a different socket number).

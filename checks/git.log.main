@@ -1,3 +1,23 @@
+commit 5b11d657bb7b2412e38c777d79f557eff846f448
+tree 30523369c07009af29fbedcefef6756ae03cd995
+parent 3463141d567746b6b55c4ac4180efd1d0086e5b4
+author Live Networks, Inc <invalid@example.com> 1798070400 +0000
+committer live555-unofficial-archive <invalid@example.com> 1798070400 +0000
+
+    unpack live.2026.12.24.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Updated the fix that we'd made in version 2026.10.22 to properly handle RTP/RTCP-over-TCP
+      streaming if the "PLAY" command uses a different connection than the "SETUP" command.
+      (We also need to use the "PLAY" command's 'TLS state'; not just its socket number.)
+    - If we handle a custom RTSP "REGISTER" command, and do password checking on this, then we
+      also need to do password checking when we handle "DEREGISTER".
+    - Fixed a problem with the handling of the "reuse_connection" parameter in "REGISTER" commands.
+      (Thanks to Vivek Vardhan for reporting these issues.)
+
 commit 3463141d567746b6b55c4ac4180efd1d0086e5b4
 tree 78efe9aade801837070778d4db6eaeff5a3d3e60
 parent 7c79b03ef8ded155d2d4ee910654dbf8d2cabb57
