@@ -6,6 +6,45 @@
 </head>
 <body>
 <h1>live555 unofficial archive - list</h1>
+<h2 id='2026.12.24'>2026.12.24</h2>
+<ul>
+<li>size: 680 K</li>
+<li>tarball: <a href='https://github.com/lengfeld/live555-unofficial-archive/raw/main/srcs/localgetter/live.2026.12.24.tar.gz'>live.2026.12.24.tar.gz</a></li>
+<li>git tag link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/tree/v2026.12.24'>v2026.12.24</a></li>
+<li>git diff link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/compare/v2026.12.23..v2026.12.24'>v2026.12.23..v2026.12.24</a></li>
+</ul>
+<h3>Changelog</h3>
+<pre>- Updated the fix that we'd made in version 2026.10.22 to properly handle RTP/RTCP-over-TCP
+  streaming if the "PLAY" command uses a different connection than the "SETUP" command.
+  (We also need to use the "PLAY" command's 'TLS state'; not just its socket number.)
+- If we handle a custom RTSP "REGISTER" command, and do password checking on this, then we
+  also need to do password checking when we handle "DEREGISTER".
+- Fixed a problem with the handling of the "reuse_connection" parameter in "REGISTER" commands.
+  (Thanks to Vivek Vardhan for reporting these issues.)</pre>
+<h3>Checksums</h3>
+<ul>
+<li>md5: 3c4bab0194909858b595d573bf5eb257</li>
+<li>sha256: bdd2ccf54e0e12cd3a4b60093ee35da80c62d0039a91da8e1fb6eeb8c97e8419</li>
+<li>sha512: 899bfa45f9abe670b5f60b9c883ab7c853893dcad53f421ad0ca1aeeebefd746d6e7adc801cb7dfbb960853b36b8a47394400fc8a545e2ab1757116996d8606a</li>
+</ul>
+<h2 id='2026.12.23'>2026.12.23</h2>
+<ul>
+<li>size: 679 K</li>
+<li>tarball: <a href='https://github.com/lengfeld/live555-unofficial-archive/raw/main/srcs/localgetter/live.2026.12.23.tar.gz'>live.2026.12.23.tar.gz</a></li>
+<li>git tag link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/tree/v2026.12.23'>v2026.12.23</a></li>
+<li>git diff link: <a href='https://github.com/lengfeld/live555-unofficial-git-archive/compare/v2026.12.22..v2026.12.23'>v2026.12.22..v2026.12.23</a></li>
+</ul>
+<h3>Changelog</h3>
+<pre>- When parsing the SDP for a RTP audio session, check for an invalid channel count of 0.
+- Fixed a potential memory leak that could be caused by handling some RTCP "BYE" packets.
+- Fixed a potential memory leak in "RTSPServer" that could be caused by malformed Transport: headers.
+  (Thanks to Vivek Vardhan for reporting these issues.)</pre>
+<h3>Checksums</h3>
+<ul>
+<li>md5: 5e2e97fb31e7bcac655e9bb9692affaa</li>
+<li>sha256: 6af5c50cf0f3f3f6cbf3fe06aa1523799666c7d85054dc45078467ecf3aef4d7</li>
+<li>sha512: d86c2fc37b4444946c037e7ee7dbe74f624d39d1a3c301ade5f977184118948195838fc8a04ef32ca4aefbbef5e2c1207a5888523290ae8acd250bd8820c4ac8</li>
+</ul>
 <h2 id='2026.12.22'>2026.12.22</h2>
 <ul>
 <li>size: 679 K</li>
@@ -293,7 +332,7 @@
 <h3>Changelog</h3>
 <pre>- Fixed a bug that had accidentally been introduced in version 2026.07.23: We now correctly
   parse the "RTP/SAVP" and "RTP/SAVP/TCP" profile strings.
-- When a RTSP server is asked to stream RTP/RTSP-over-TCP, we don't record the TCP socket
+- When a RTSP server is asked to stream RTP/RTCP-over-TCP, we don't record the TCP socket
   number to use when we're processing the "SETUP" command.  Instead, we have to wait until
   we're processing the "PLAY" command, because the "PLAY" command might be using a different
   TCP connection (and thus a different socket number).
