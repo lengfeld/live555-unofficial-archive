@@ -1,3 +1,19 @@
+commit 12b192ddca7174963492e156e98e88db4793e28b
+tree 9b7bd7c555042945f174118183cc67b2b3d5e176
+parent 5b11d657bb7b2412e38c777d79f557eff846f448
+author Live Networks, Inc <invalid@example.com> 1798156800 +0000
+committer live555-unofficial-archive <invalid@example.com> 1798156800 +0000
+
+    unpack live.2026.12.25.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Updated the fix to the handling of the "reuse_connection" parameter in "REGISTER" commands,
+      so that it now works correctly (I hope).
+    - Updated the "live555 Media Server" binary releases to use the latest version of the LIVE555 code.
+
 commit 5b11d657bb7b2412e38c777d79f557eff846f448
 tree 30523369c07009af29fbedcefef6756ae03cd995
 parent 3463141d567746b6b55c4ac4180efd1d0086e5b4

@@ -1,3 +1,7 @@
+2026.12.25:
+- Updated the fix to the handling of the "reuse_connection" parameter in "REGISTER" commands,
+  so that it now works correctly (I hope).
+- Updated the "live555 Media Server" binary releases to use the latest version of the LIVE555 code.
 2026.12.24:
 - Updated the fix that we'd made in version 2026.10.22 to properly handle RTP/RTCP-over-TCP
   streaming if the "PLAY" command uses a different connection than the "SETUP" command.

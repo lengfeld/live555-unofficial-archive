@@ -12436,3 +12436,37 @@ Date:   Thu Dec 24 00:00:00 2026 +0000
     
     Copyright (c), Live Networks, Inc.  All rights reserved
 ----
+tag v2026.12.25
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Dec 25 00:00:00 2026 +0000
+
+live555 2026.12.25
+
+commit 12b192ddca7174963492e156e98e88db4793e28b
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Dec 25 00:00:00 2026 +0000
+
+    unpack live.2026.12.25.tar.gz
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved.
+    
+    Changelog:
+    
+    - Updated the fix to the handling of the "reuse_connection" parameter in "REGISTER" commands,
+      so that it now works correctly (I hope).
+    - Updated the "live555 Media Server" binary releases to use the latest version of the LIVE555 code.
+----
+tag v2026.12.25-tree
+Tagger: live555-unofficial-archive <invalid@example.com>
+Date:   Fri Dec 25 00:00:00 2026 +0000
+
+live555 2026.12.25 from localgetter
+
+commit e8e8e331bb321d6861b48f21e383960345f8a1a7
+Author: Live Networks, Inc <invalid@example.com>
+Date:   Fri Dec 25 00:00:00 2026 +0000
+
+    unpack live.2026.12.25.tar.gz from localgetter
+    
+    Copyright (c), Live Networks, Inc.  All rights reserved
+----
